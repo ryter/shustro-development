@@ -1,0 +1,40 @@
+@use "../helpers/variables" as *;
+
+@mixin center($horizontal: -50%, $vertical: -50%) {
+    transform: translate($horizontal, $vertical);
+}
+
+@mixin placeholder($color) {
+    &::-webkit-input-placeholder {
+        color: $color;
+        font-family: inherit;
+        font-size: inherit;
+        line-height: inherit;
+    }
+
+    &::-moz-placeholder {
+        color: $color;
+        font-family: inherit;
+        font-size: inherit;
+        line-height: inherit;
+    }
+
+    &:-ms-input-placeholder {
+        color: $color;
+        font-family: inherit;
+        font-size: inherit;
+        line-height: inherit;
+    }
+
+    &:-moz-placeholder {
+        color: $color;
+        font-family: inherit;
+        font-size: inherit;
+        line-height: inherit;
+    }
+}
+
+@mixin pseudo-block($content: '', $display: block) {
+    content: $content;
+    display: $display;
+}

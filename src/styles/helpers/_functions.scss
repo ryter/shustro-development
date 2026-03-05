@@ -1,0 +1,18 @@
+@use "../helpers/variables" as *;
+
+@function em($pixels, $context: $browser-context) {
+    @return calc($pixels/$context)+em;
+}
+
+@function lh($font-size, $line-height) {
+    @return calc($line-height / $font-size);
+}
+
+// @function stripUnit($value) {
+//     @return $value / ($value * 0 + 1);
+// }
+
+@function remConvert($size) {
+    @return calc($size / $font-size-default)+rem;
+    //@return calc(stripUnit($size) / stripUnit($font-size-default))+rem;
+}

@@ -1,0 +1,86 @@
+@use "../../../styles/helpers/variables" as *;
+@use "../../../styles/helpers/functions" as *;
+
+.block-projects {
+    padding: 60px 60px 0;
+    display: flex;
+    margin: 0 0 120px 0;
+
+    @media (max-width: 1270px) {
+        padding: 40px 40px 0;
+        margin: 0 0 70px 0;
+    }
+
+    @media (max-width: 768px) {
+        padding: 20px 20px 0;
+    }
+
+    @media (max-width: 540px) {
+        flex-wrap: wrap;    
+    }
+
+    .separator {
+        background: rgba(27, 27, 27, 0.05);
+        display: block;
+        width: 2px;
+        margin: 0 0 0 40px;
+
+        @media (max-width: 768px) {
+            display: none;
+        }
+    }
+
+    .coll {
+        display: flex;
+        align-items: center;
+        width: 50%;
+        color: #1B1B1B;
+
+        &:last-child {
+            padding: 0 0 0 40px;
+
+            @media (max-width: 540px) {
+                padding: 0;
+            }
+        }
+
+        &:first-child {
+            @media (max-width: 540px) {
+                margin-bottom: 20px;
+            }
+        }
+
+        @media (max-width: 540px) {
+            width: 100%;
+        }
+    }
+
+    p {
+        font-size: remConvert(54);
+        line-height: lh(54, 54);
+        margin: 0;
+
+        @media (max-width: 1270px) {
+            font-size: remConvert(34);
+        }
+
+        @media (max-width: 768px) {
+            font-size: remConvert(24);
+        }
+    }
+
+    strong {
+        display: block;
+        font-size: remConvert(120);
+        margin: 0 40px 0 0;
+
+        @media (max-width: 1270px) {
+            font-size: remConvert(80);
+        }
+
+        @media (max-width: 768px) {
+            font-size: remConvert(54);
+            margin: 0 20px 0 0;
+        }
+    }
+}
